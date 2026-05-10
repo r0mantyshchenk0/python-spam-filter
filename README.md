@@ -1,4 +1,4 @@
-@"
+
 # Python Spam Filter
 
 A simple spam email classifier written in Python.
